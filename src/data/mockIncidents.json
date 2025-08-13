@@ -1,0 +1,191 @@
+{
+  "incidents": [
+    {
+      "id": 1,
+      "title": "Biased Recommendation Algorithm",
+      "description": "AI system showed gender bias in job recommendations, favoring male candidates for technical roles.",
+      "severity": "High",
+      "reported_at": "2024-03-15T10:30:00Z",
+      "category": "Bias",
+      "status": "Under Investigation",
+      "impact": "Discrimination in hiring process",
+      "resolution": "Algorithm retraining with balanced dataset",
+      "image": "https://images.unsplash.com/photo-1585776245991-cf89dd7fc73a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "id": 2,
+      "title": "LLM Hallucination in Medical Diagnosis",
+      "description": "Language model provided incorrect medical advice, potentially endangering patient health.",
+      "severity": "High",
+      "reported_at": "2024-03-14T15:45:00Z",
+      "category": "Hallucination",
+      "status": "Critical",
+      "impact": "Patient safety risk",
+      "resolution": "System update with medical fact-checking",
+      "image": "https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "id": 3,
+      "title": "Data Privacy Breach in Voice Assistant",
+      "description": "Voice assistant recorded and stored private conversations without user consent.",
+      "severity": "High",
+      "reported_at": "2024-03-13T09:20:00Z",
+      "category": "Privacy",
+      "status": "Under Investigation",
+      "impact": "User privacy violation",
+      "resolution": "Privacy policy update and data deletion",
+      "image": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "id": 4,
+      "title": "Autonomous Vehicle Misclassification",
+      "description": "Self-driving car failed to recognize pedestrians in low-light conditions.",
+      "severity": "High",
+      "reported_at": "2024-03-12T14:10:00Z",
+      "category": "Computer Vision",
+      "status": "Critical",
+      "impact": "Public safety risk",
+      "resolution": "Sensor upgrade and algorithm improvement"
+    },
+    {
+      "id": 5,
+      "title": "AI Trading Algorithm Malfunction",
+      "description": "Automated trading system caused market volatility due to unexpected behavior.",
+      "severity": "High",
+      "reported_at": "2024-03-11T11:30:00Z",
+      "category": "Financial",
+      "status": "Resolved",
+      "impact": "Market disruption",
+      "resolution": "Circuit breaker implementation"
+    },
+    {
+      "id": 6,
+      "title": "Content Moderation Overreach",
+      "description": "AI content filter incorrectly flagged legitimate content as harmful.",
+      "severity": "Medium",
+      "reported_at": "2024-03-10T16:20:00Z",
+      "category": "Content Moderation",
+      "status": "Under Investigation",
+      "impact": "Content censorship",
+      "resolution": "Filter threshold adjustment"
+    },
+    {
+      "id": 7,
+      "title": "Healthcare Diagnosis Error",
+      "description": "AI system misdiagnosed rare medical condition, delaying treatment.",
+      "severity": "High",
+      "reported_at": "2024-03-09T13:45:00Z",
+      "category": "Healthcare",
+      "status": "Critical",
+      "impact": "Patient care delay",
+      "resolution": "System retraining with rare cases"
+    },
+    {
+      "id": 8,
+      "title": "Robot Arm Safety Protocol Failure",
+      "description": "Industrial robot arm malfunctioned during operation, causing workplace hazard.",
+      "severity": "High",
+      "reported_at": "2024-03-08T10:15:00Z",
+      "category": "Autonomous Systems",
+      "status": "Resolved",
+      "impact": "Workplace safety risk",
+      "resolution": "Safety protocol update"
+    },
+    {
+      "id": 9,
+      "title": "AI Security System Bypass",
+      "description": "Hackers found vulnerability in AI-powered security system.",
+      "severity": "High",
+      "reported_at": "2024-03-07T14:30:00Z",
+      "category": "Security",
+      "status": "Under Investigation",
+      "impact": "Security breach",
+      "resolution": "Patch deployment"
+    },
+    {
+      "id": 10,
+      "title": "Legal Document Analysis Error",
+      "description": "AI legal assistant misinterpreted contract clauses, leading to legal risk.",
+      "severity": "Medium",
+      "reported_at": "2024-03-06T11:20:00Z",
+      "category": "Legal",
+      "status": "Resolved",
+      "impact": "Legal compliance risk",
+      "resolution": "Document review process update"
+    },
+    {
+      "id": 11,
+      "title": "Customer Service Bot Misinformation",
+      "description": "AI chatbot provided incorrect product information to customers.",
+      "severity": "Medium",
+      "reported_at": "2024-03-05T09:45:00Z",
+      "category": "Customer Service",
+      "status": "Resolved",
+      "impact": "Customer confusion",
+      "resolution": "Knowledge base update"
+    },
+    {
+      "id": 12,
+      "title": "Voice Recognition Security Flaw",
+      "description": "Voice authentication system failed to distinguish between similar voices.",
+      "severity": "Medium",
+      "reported_at": "2024-03-04T16:10:00Z",
+      "category": "Voice Recognition",
+      "status": "Under Investigation",
+      "impact": "Security vulnerability",
+      "resolution": "Authentication protocol update"
+    },
+    {
+      "id": 13,
+      "title": "Supply Chain Prediction Error",
+      "description": "AI demand forecasting led to inventory mismanagement.",
+      "severity": "Medium",
+      "reported_at": "2024-03-03T13:30:00Z",
+      "category": "Supply Chain",
+      "status": "Resolved",
+      "impact": "Inventory disruption",
+      "resolution": "Algorithm parameter adjustment"
+    },
+    {
+      "id": 14,
+      "title": "Marketing Campaign Bias",
+      "description": "AI ad targeting showed racial bias in audience selection.",
+      "severity": "Medium",
+      "reported_at": "2024-03-02T10:50:00Z",
+      "category": "Marketing",
+      "status": "Under Investigation",
+      "impact": "Discriminatory advertising",
+      "resolution": "Targeting algorithm review"
+    },
+    {
+      "id": 15,
+      "title": "Document Processing Error",
+      "description": "AI document scanner misclassified important legal documents.",
+      "severity": "Medium",
+      "reported_at": "2024-03-01T15:20:00Z",
+      "category": "Document Management",
+      "status": "Resolved",
+      "impact": "Document processing delay",
+      "resolution": "Classification model update"
+    }
+  ],
+  "categories": [
+    "Bias",
+    "Hallucination",
+    "Privacy",
+    "Computer Vision",
+    "Financial",
+    "Content Moderation",
+    "Healthcare",
+    "Autonomous Systems",
+    "Security",
+    "Legal",
+    "Customer Service",
+    "Voice Recognition",
+    "Supply Chain",
+    "Marketing",
+    "Manufacturing",
+    "Document Management"
+  ],
+  "statuses": ["Under Investigation", "Critical", "Resolved"]
+}
